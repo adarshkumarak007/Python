@@ -1,0 +1,151 @@
+order_id,order_date,customer_id,city,region,product,category,quantity,unit_price,discount,payment_method,sales_rep,returned,gross_sales,net_sales,total_units_value,year,month,day,high_value_order,sales_band,service_charge
+ORD1001,2025-07-16,CUST127,Ahmedabad,West,Laptop,Electronics,4,69845.6,0.1,Cash,Ishaan,False,279382.4,251444.16,279382.4,2025,7,16,True,High,12572.208
+ORD1002,2025-06-03,CUST140,Pune,West,Pen Pack,Stationery,1,120.13,0.05,Debit Card,Ishaan,True,120.13,114.12,120.13,2025,6,3,False,Low,5.706
+ORD1003,2025-05-16,CUST114,Bhubaneswar,East,Office Desk,Furniture,2,12747.82,0.0,UPI,Ishaan,False,25495.64,25495.64,25495.64,2025,5,16,False,High,1274.7820000000002
+ORD1004,2025-01-21,CUST119,Chennai,South,Pen Pack,Stationery,7,129.69,0.1,Debit Card,Aarav,False,907.83,817.05,907.8299999999999,2025,1,21,False,Low,40.8525
+ORD1005,2025-08-12,CUST146,Jaipur,North,Office Desk,Furniture,5,13175.71,0.2,UPI,Kabir,False,65878.55,52702.84,65878.54999999999,2025,8,12,True,High,2635.142
+ORD1006,2025-05-19,CUST148,Jaipur,North,Pen Pack,Stationery,1,120.68,0.0,UPI,Ishaan,False,120.68,120.68,120.68,2025,5,19,False,Low,6.034000000000001
+ORD1007,2025-01-30,CUST145,Mumbai,West,Notebook,Stationery,3,96.28,0.15,Credit Card,Ishaan,False,288.84,245.51,288.84000000000003,2025,1,30,False,Low,12.275500000000001
+ORD1008,2025-09-07,CUST124,Chandigarh,North,Notebook,Stationery,2,82.92,0.1,Credit Card,Ishaan,False,165.84,149.26,165.84,2025,9,7,False,Low,7.463
+ORD1009,2025-06-01,CUST133,Bhubaneswar,East,Office Desk,Furniture,4,11814.54,0.0,Net Banking,Meera,False,47258.16,47258.16,47258.16,2025,6,1,True,High,2362.9080000000004
+ORD1010,2025-06-22,CUST131,Mumbai,West,Laptop,Electronics,5,66276.88,0.05,Credit Card,Kabir,False,331384.4,314815.18,331384.4,2025,6,22,True,High,15740.759
+ORD1011,2025-03-24,CUST143,Bengaluru,South,Backpack,Accessories,3,1717.78,0.0,Net Banking,Diya,False,5153.34,5153.34,5153.34,2025,3,24,False,Medium,257.66700000000003
+ORD1012,2025-02-07,CUST121,Ahmedabad,West,Desk Chair,Furniture,4,8276.59,0.1,Credit Card,Diya,False,33106.36,29795.72,33106.36,2025,2,7,False,High,1489.786
+ORD1013,2025-02-01,CUST146,Jaipur,North,Monitor,Electronics,1,15225.36,0.05,Net Banking,Aarav,False,15225.36,14464.09,15225.36,2025,2,1,False,Medium,723.2045
+ORD1014,2025-05-29,CUST131,Pune,West,Desk Chair,Furniture,4,7710.95,0.0,Net Banking,Aarav,False,30843.8,30843.8,30843.8,2025,5,29,False,High,1542.19
+ORD1015,2025-04-12,CUST139,Chandigarh,North,Monitor,Electronics,7,15711.4,0.1,Credit Card,Ishaan,False,109979.8,98981.82,109979.8,2025,4,12,True,High,4949.091
+ORD1016,2025-08-25,CUST107,Pune,West,Keyboard,Electronics,4,1744.21,0.0,Cash,Diya,False,6976.84,6976.84,6976.84,2025,8,25,False,Medium,348.84200000000004
+ORD1017,2025-08-31,CUST125,Hyderabad,South,Pen Pack,Stationery,5,114.22,0.15,Cash,Kabir,False,571.1,485.44,571.1,2025,8,31,False,Low,24.272000000000002
+ORD1018,2025-02-12,CUST140,Mumbai,West,Monitor,Electronics,5,15036.1,0.0,UPI,Kabir,False,75180.5,75180.5,75180.5,2025,2,12,True,High,3759.025
+ORD1019,2025-07-18,CUST115,Hyderabad,South,Mouse,Electronics,2,797.82,0.05,Net Banking,Meera,False,1595.64,1515.86,1595.64,2025,7,18,False,Low,75.79299999999999
+ORD1020,2025-07-03,CUST124,Hyderabad,South,Desk Chair,Furniture,5,7208.02,0.2,UPI,Aarav,False,36040.1,28832.08,36040.100000000006,2025,7,3,False,High,1441.6040000000003
+ORD1021,2025-07-21,CUST141,Kolkata,East,Keyboard,Electronics,4,1959.86,0.05,Net Banking,Diya,False,7839.44,7447.47,7839.44,2025,7,21,False,Medium,372.37350000000004
+ORD1022,2025-09-12,CUST128,Kolkata,East,Office Desk,Furniture,4,11548.63,0.15,Credit Card,Meera,False,46194.52,39265.34,46194.52,2025,9,12,True,High,1963.2669999999998
+ORD1023,2025-07-19,CUST147,Chandigarh,North,Monitor,Electronics,5,14074.02,0.1,Credit Card,Aarav,False,70370.1,63333.09,70370.1,2025,7,19,True,High,3166.6545
+ORD1024,2025-10-20,CUST116,Nagpur,Central,Notebook,Stationery,2,83.41,0.05,Debit Card,Ishaan,False,166.82,158.48,166.82,2025,10,20,False,Low,7.9239999999999995
+ORD1025,2025-03-02,CUST150,Hyderabad,South,Backpack,Accessories,7,1555.78,0.05,UPI,Aarav,False,10890.46,10345.94,10890.46,2025,3,2,False,Medium,517.297
+ORD1026,2025-03-31,CUST143,Jaipur,North,Office Desk,Furniture,4,13732.85,0.15,Credit Card,Anaya,False,54931.4,46691.69,54931.4,2025,3,31,True,High,2334.5845000000004
+ORD1027,2025-05-21,CUST145,Kolkata,East,Mouse,Electronics,3,900.12,0.1,Cash,Ishaan,False,2700.36,2430.32,2700.36,2025,5,21,False,Low,121.51600000000002
+ORD1028,2025-01-02,CUST145,Bengaluru,South,Monitor,Electronics,7,13968.93,0.0,Cash,Diya,False,97782.51,97782.51,97782.51000000001,2025,1,2,True,High,4889.1255
+ORD1029,2025-08-04,CUST117,Guwahati,East,Monitor,Electronics,7,13852.69,0.0,Debit Card,Meera,False,96968.83,96968.83,96968.83,2025,8,4,True,High,4848.4415
+ORD1030,2025-10-08,CUST149,Delhi,North,Desk Chair,Furniture,1,7498.44,0.0,Credit Card,Meera,False,7498.44,7498.44,7498.44,2025,10,8,False,Medium,374.922
+ORD1031,2025-08-18,CUST105,Ahmedabad,West,Backpack,Accessories,5,1529.54,0.15,Net Banking,Aarav,False,7647.7,6500.54,7647.7,2025,8,18,False,Medium,325.02700000000004
+ORD1032,2025-06-20,CUST126,Jaipur,North,Desk Chair,Furniture,7,7734.2,0.0,Credit Card,Anaya,False,54139.4,54139.4,54139.4,2025,6,20,True,High,2706.9700000000003
+ORD1033,2025-10-16,CUST143,Bengaluru,South,Office Desk,Furniture,7,11555.93,0.05,Cash,Aarav,False,80891.51,76846.93,80891.51000000001,2025,10,16,True,High,3842.3464999999997
+ORD1034,2025-01-02,CUST122,Bhubaneswar,East,Pen Pack,Stationery,7,123.27,0.15,Cash,Ishaan,False,862.89,733.46,862.89,2025,1,2,False,Low,36.673
+ORD1035,2025-07-19,CUST117,Jaipur,North,Water Bottle,Accessories,1,481.18,0.1,Cash,Meera,False,481.18,433.06,481.18,2025,7,19,False,Low,21.653000000000002
+ORD1036,2025-08-15,CUST106,Indore,Central,Backpack,Accessories,5,1590.82,0.05,Net Banking,Anaya,False,7954.1,7556.4,7954.099999999999,2025,8,15,False,Medium,377.82
+ORD1037,2025-06-09,CUST148,Kolkata,East,Keyboard,Electronics,2,1732.68,0.1,Net Banking,Aarav,False,3465.36,3118.82,3465.36,2025,6,9,False,Low,155.94100000000003
+ORD1038,2025-04-18,CUST146,Guwahati,East,Desk Chair,Furniture,2,8333.83,0.0,Debit Card,Aarav,False,16667.66,16667.66,16667.66,2025,4,18,False,High,833.383
+ORD1039,2025-06-23,CUST110,Bengaluru,South,Mouse,Electronics,2,799.67,0.0,Net Banking,Aarav,False,1599.34,1599.34,1599.34,2025,6,23,False,Low,79.967
+ORD1040,2025-06-04,CUST137,Guwahati,East,Desk Chair,Furniture,5,7728.66,0.0,Cash,Anaya,False,38643.3,38643.3,38643.3,2025,6,4,True,High,1932.1650000000002
+ORD1041,2025-05-28,CUST148,Jaipur,North,Office Desk,Furniture,2,12032.68,0.05,Credit Card,Aarav,False,24065.36,24065.36,24065.36,2025,5,28,False,High,1203.268
+ORD1042,2025-10-05,CUST121,Hyderabad,South,Laptop,Electronics,4,60989.56,0.15,Cash,Aarav,False,243958.24,207364.5,243958.24,2025,10,5,True,High,10368.225
+ORD1043,2025-08-29,CUST132,Indore,Central,Water Bottle,Accessories,7,493.35,0.15,Cash,Aarav,False,3453.45,2935.43,3453.4500000000003,2025,8,29,False,Low,146.7715
+ORD1044,2025-09-05,CUST140,Jaipur,North,Pen Pack,Stationery,4,121.51,0.15,Cash,Meera,False,486.04,413.13,486.04,2025,9,5,False,Low,20.6565
+ORD1045,2025-01-19,CUST117,Chennai,South,Keyboard,Electronics,1,1810.83,0.05,Debit Card,Kabir,False,1810.83,1720.29,1810.83,2025,1,19,False,Low,86.0145
+ORD1046,2025-05-11,CUST134,Hyderabad,South,Pen Pack,Stationery,3,125.21,0.0,Net Banking,Kabir,True,375.63,375.63,375.63,2025,5,11,False,Low,18.7815
+ORD1047,2025-05-19,CUST128,Chennai,South,Pen Pack,Stationery,4,128.73,0.1,Cash,Meera,False,514.92,463.43,514.92,2025,5,19,False,Low,23.1715
+ORD1048,2025-02-23,CUST146,Bengaluru,South,Laptop,Electronics,6,62168.13,0.1,Net Banking,Meera,False,373008.78,335707.9,373008.77999999997,2025,2,23,True,High,16785.395
+ORD1049,2025-07-06,CUST148,Chandigarh,North,Notebook,Stationery,6,84.17,0.15,UPI,Ishaan,False,505.02,429.27,505.02,2025,7,6,False,Low,21.4635
+ORD1050,2025-05-14,CUST137,Bhubaneswar,East,Desk Chair,Furniture,6,8292.34,0.15,UPI,Aarav,False,49754.04,42290.93,49754.04,2025,5,14,True,High,2114.5465
+ORD1051,2025-02-20,CUST134,Pune,West,Office Desk,Furniture,2,12771.14,0.05,Cash,Ishaan,False,25542.28,24265.17,25542.28,2025,2,20,False,High,1213.2585
+ORD1052,2025-06-05,CUST140,Mumbai,West,Backpack,Accessories,4,1644.68,0.15,Cash,Aarav,False,6578.72,5591.91,6578.72,2025,6,5,False,Medium,279.5955
+ORD1053,2025-08-07,CUST137,Ahmedabad,West,Desk Chair,Furniture,3,8263.15,0.1,Net Banking,Ishaan,False,24789.45,22310.5,24789.449999999997,2025,8,7,False,High,1115.525
+ORD1054,2025-08-27,CUST105,Hyderabad,South,Notebook,Stationery,3,87.89,0.0,Debit Card,Kabir,False,263.67,263.67,263.67,2025,8,27,False,Low,13.183500000000002
+ORD1055,2025-02-08,CUST131,Chennai,South,Pen Pack,Stationery,6,122.34,0.15,UPI,Kabir,False,734.04,623.93,734.04,2025,2,8,False,Low,31.1965
+ORD1056,2025-01-02,CUST144,Indore,Central,Notebook,Stationery,6,98.21,0.0,UPI,Aarav,False,589.26,589.26,589.26,2025,1,2,False,Low,29.463
+ORD1057,2025-01-10,CUST122,Kolkata,East,Desk Chair,Furniture,5,7193.27,0.05,Net Banking,Kabir,False,35966.35,34168.03,35966.350000000006,2025,1,10,False,High,1708.4015
+ORD1058,2025-01-04,CUST120,Guwahati,East,Monitor,Electronics,3,15737.13,0.1,UPI,Anaya,False,47211.39,42490.25,47211.39,2025,1,4,True,High,2124.5125000000003
+ORD1059,2025-08-22,CUST107,Chennai,South,Notebook,Stationery,6,84.52,0.2,Cash,Aarav,False,507.12,405.7,507.12,2025,8,22,False,Low,20.285
+ORD1060,2025-09-17,CUST141,Bhopal,Central,Notebook,Stationery,1,86.7,0.0,UPI,Anaya,False,86.7,86.7,86.7,2025,9,17,False,Low,4.335
+ORD1061,2025-09-30,CUST150,Ahmedabad,West,Keyboard,Electronics,1,1657.76,0.0,Net Banking,Diya,False,1657.76,1657.76,1657.76,2025,9,30,False,Low,82.888
+ORD1062,2025-03-15,CUST143,Nagpur,Central,Keyboard,Electronics,1,1915.51,0.15,Net Banking,Anaya,False,1915.51,1628.18,1915.51,2025,3,15,False,Low,81.409
+ORD1063,2025-05-17,CUST128,Jaipur,North,Desk Chair,Furniture,2,7351.39,0.05,UPI,Anaya,False,14702.78,13967.64,14702.78,2025,5,17,False,Medium,698.3820000000001
+ORD1064,2025-09-01,CUST127,Chandigarh,North,Desk Chair,Furniture,6,7447.03,0.0,Cash,Meera,False,44682.18,44682.18,44682.18,2025,9,1,True,High,2234.109
+ORD1065,2025-01-22,CUST121,Delhi,North,Office Desk,Furniture,5,11595.29,0.15,Credit Card,Aarav,False,57976.45,49279.98,57976.450000000004,2025,1,22,True,High,2463.9990000000003
+ORD1066,2025-04-23,CUST144,Jaipur,North,Pen Pack,Stationery,7,120.3,0.1,Debit Card,Aarav,False,842.1,757.89,842.1,2025,4,23,False,Low,37.8945
+ORD1067,2025-06-12,CUST123,Nagpur,Central,Keyboard,Electronics,3,1843.28,0.1,UPI,Aarav,False,5529.84,4976.86,5529.84,2025,6,12,False,Low,248.843
+ORD1068,2025-07-27,CUST148,Kolkata,East,Desk Chair,Furniture,3,7841.73,0.0,UPI,Diya,False,23525.19,23525.19,23525.19,2025,7,27,False,High,1176.2595
+ORD1069,2025-08-24,CUST143,Kolkata,East,Notebook,Stationery,5,93.08,0.05,Net Banking,Meera,False,465.4,442.13,465.4,2025,8,24,False,Low,22.1065
+ORD1070,2025-10-04,CUST105,Chennai,South,Notebook,Stationery,1,89.58,0.05,Credit Card,Meera,False,89.58,85.1,89.58,2025,10,4,False,Low,4.255
+ORD1071,2025-06-14,CUST118,Pune,West,Office Desk,Furniture,5,12967.97,0.0,UPI,Kabir,False,64839.85,64839.85,64839.85,2025,6,14,True,High,3241.9925000000003
+ORD1072,2025-06-07,CUST107,Ahmedabad,West,Office Desk,Furniture,3,12653.66,0.1,Net Banking,Meera,False,37960.98,34164.88,37960.979999999996,2025,6,7,False,High,1708.244
+ORD1073,2025-03-22,CUST103,Kolkata,East,Pen Pack,Stationery,6,117.19,0.15,UPI,Aarav,False,703.14,597.67,703.14,2025,3,22,False,Low,29.883499999999998
+ORD1074,2025-09-04,CUST137,Bhopal,Central,Water Bottle,Accessories,1,436.73,0.0,UPI,Ishaan,False,436.73,436.73,436.73,2025,9,4,False,Low,21.8365
+ORD1075,2025-05-12,CUST112,Jaipur,North,Backpack,Accessories,6,1718.69,0.05,Cash,Aarav,False,10312.14,9796.53,10312.14,2025,5,12,False,Medium,489.82650000000007
+ORD1076,2025-05-31,CUST139,Hyderabad,South,Office Desk,Furniture,7,13739.8,0.1,UPI,Ishaan,False,96178.6,86560.74,96178.59999999999,2025,5,31,True,High,4328.037
+ORD1077,2025-10-05,CUST124,Bengaluru,South,Pen Pack,Stationery,5,110.63,0.0,Cash,Aarav,False,553.15,553.15,553.15,2025,10,5,False,Low,27.6575
+ORD1078,2025-10-04,CUST133,Bhopal,Central,Desk Chair,Furniture,7,7956.58,0.15,Debit Card,Kabir,True,55696.06,47341.65,55696.06,2025,10,4,True,High,2367.0825
+ORD1079,2025-04-09,CUST146,Bengaluru,South,Water Bottle,Accessories,1,475.18,0.05,Credit Card,Diya,False,475.18,451.42,475.18,2025,4,9,False,Low,22.571
+ORD1080,2025-10-10,CUST150,Indore,Central,Keyboard,Electronics,1,1731.44,0.0,Cash,Kabir,False,1731.44,1731.44,1731.44,2025,10,10,False,Low,86.572
+ORD1081,2025-03-22,CUST121,Chandigarh,North,Laptop,Electronics,2,69669.98,0.1,Cash,Ishaan,False,139339.96,125405.96,139339.96,2025,3,22,True,High,6270.298000000001
+ORD1082,2025-08-06,CUST117,Jaipur,North,Notebook,Stationery,3,91.54,0.0,Debit Card,Ishaan,False,274.62,274.62,274.62,2025,8,6,False,Low,13.731000000000002
+ORD1083,2025-04-21,CUST120,Indore,Central,Notebook,Stationery,4,97.53,0.05,Debit Card,Kabir,False,390.12,370.61,390.12,2025,4,21,False,Low,18.5305
+ORD1084,2025-06-05,CUST120,Kolkata,East,Water Bottle,Accessories,1,446.28,0.15,UPI,Kabir,False,446.28,379.34,446.28,2025,6,5,False,Low,18.967
+ORD1085,2025-03-19,CUST108,Jaipur,North,Monitor,Electronics,1,15760.67,0.05,Debit Card,Aarav,False,15760.67,14972.64,15760.67,2025,3,19,False,Medium,748.6320000000001
+ORD1086,2025-02-21,CUST144,Chennai,South,Desk Chair,Furniture,5,8065.81,0.2,Net Banking,Ishaan,False,40329.05,32263.24,40329.05,2025,2,21,False,High,1613.1620000000003
+ORD1087,2025-06-04,CUST104,Bhopal,Central,Notebook,Stationery,6,98.4,0.1,Debit Card,Ishaan,False,590.4,531.36,590.4000000000001,2025,6,4,False,Low,26.568
+ORD1088,2025-07-14,CUST108,Kolkata,East,Water Bottle,Accessories,4,466.98,0.2,Net Banking,Ishaan,True,1867.92,1494.34,1867.92,2025,7,14,False,Low,74.717
+ORD1089,2025-07-11,CUST149,Pune,West,Backpack,Accessories,3,1507.67,0.0,Net Banking,Anaya,False,4523.01,4523.01,4523.01,2025,7,11,False,Low,226.15050000000002
+ORD1090,2025-04-08,CUST112,Bhubaneswar,East,Water Bottle,Accessories,7,447.34,0.1,Debit Card,Ishaan,False,3131.38,2818.24,3131.3799999999997,2025,4,8,False,Low,140.912
+ORD1091,2025-05-14,CUST119,Bhopal,Central,Keyboard,Electronics,6,1667.98,0.05,Net Banking,Ishaan,False,10007.88,9507.49,10007.880000000001,2025,5,14,False,Medium,475.3745
+ORD1092,2025-07-17,CUST120,Mumbai,West,Pen Pack,Stationery,6,129.09,0.1,Net Banking,Diya,False,774.54,697.09,774.54,2025,7,17,False,Low,34.8545
+ORD1093,2025-03-12,CUST127,Mumbai,West,Mouse,Electronics,7,782.69,0.05,Cash,Kabir,False,5478.83,5204.89,5478.83,2025,3,12,False,Medium,260.2445
+ORD1094,2025-07-03,CUST139,Nagpur,Central,Notebook,Stationery,5,86.65,0.15,Net Banking,Diya,False,433.25,368.26,433.25,2025,7,3,False,Low,18.413
+ORD1095,2025-05-15,CUST134,Kolkata,East,Pen Pack,Stationery,3,116.34,0.15,Cash,Kabir,False,349.02,296.67,349.02,2025,5,15,False,Low,14.8335
+ORD1096,2025-05-08,CUST127,Mumbai,West,Desk Chair,Furniture,6,8578.24,0.0,UPI,Meera,False,51469.44,51469.44,51469.44,2025,5,8,True,High,2573.472
+ORD1097,2025-09-14,CUST111,Indore,Central,Mouse,Electronics,5,873.07,0.05,Credit Card,Aarav,False,4365.35,4147.08,4365.35,2025,9,14,False,Low,207.354
+ORD1098,2025-01-25,CUST149,Chennai,South,Mouse,Electronics,1,812.9,0.0,Net Banking,Kabir,False,812.9,812.9,812.9,2025,1,25,False,Low,40.645
+ORD1099,2025-09-24,CUST118,Guwahati,East,Desk Chair,Furniture,7,8231.76,0.05,Credit Card,Diya,False,57622.32,54741.2,57622.32,2025,9,24,True,High,2737.06
+ORD1100,2025-09-25,CUST131,Jaipur,South,Office Desk,Furniture,7,12691.47,0.1,UPI,Diya,False,88840.29,79956.26,88840.29,2025,9,25,True,High,3997.813
+ORD1101,2025-03-31,CUST104,Chennai,South,Water Bottle,Accessories,3,426.59,0.15,Credit Card,Ishaan,False,1279.77,1087.8,1279.77,2025,3,31,False,Low,54.39
+ORD1102,2025-07-10,CUST113,Ahmedabad,West,Office Desk,Furniture,4,12571.58,0.2,Cash,Anaya,False,50286.32,40229.06,50286.32,2025,7,10,True,High,2011.453
+ORD1103,2025-05-22,CUST116,Ahmedabad,West,Keyboard,Electronics,2,1838.14,0.0,Cash,Meera,False,3676.28,3676.28,3676.28,2025,5,22,False,Low,183.81400000000002
+ORD1104,2025-02-11,CUST103,Kolkata,East,Backpack,Accessories,1,1748.42,0.0,Debit Card,Aarav,False,1748.42,1748.42,1748.42,2025,2,11,False,Low,87.421
+ORD1105,2025-03-21,CUST132,Bhubaneswar,East,Backpack,Accessories,4,1562.02,0.0,Cash,Aarav,False,6248.08,6248.08,6248.08,2025,3,21,False,Medium,312.404
+ORD1106,2025-05-15,CUST108,Mumbai,West,Water Bottle,Accessories,2,438.47,0.05,Credit Card,Aarav,False,876.94,833.09,876.94,2025,5,15,False,Low,41.654500000000006
+ORD1107,2025-02-18,CUST121,Indore,Central,Desk Chair,Furniture,1,7889.47,0.05,Debit Card,Ishaan,False,7889.47,7495.0,7889.47,2025,2,18,False,Medium,374.75
+ORD1108,2025-06-08,CUST144,Nagpur,Central,Desk Chair,Furniture,2,7628.78,0.0,Credit Card,Diya,False,15257.56,15257.56,15257.56,2025,6,8,False,High,762.878
+ORD1109,2025-03-16,CUST110,Bengaluru,South,Pen Pack,Stationery,7,111.45,0.05,Cash,Aarav,False,780.15,741.14,780.15,2025,3,16,False,Low,37.057
+ORD1110,2025-01-07,CUST108,Delhi,North,Monitor,Electronics,7,13364.17,0.0,Cash,Meera,False,93549.19,93549.19,93549.19,2025,1,7,True,High,4677.4595
+ORD1111,2025-01-27,CUST115,Hyderabad,South,Desk Chair,Furniture,4,8004.63,0.15,Debit Card,Meera,False,32018.52,27215.74,32018.52,2025,1,27,False,High,1360.7870000000003
+ORD1112,2025-09-27,CUST128,Jaipur,North,Desk Chair,Furniture,6,8377.11,0.0,Net Banking,Meera,False,50262.66,50262.66,50262.66,2025,9,27,True,High,2513.1330000000003
+ORD1113,2025-01-24,CUST106,Indore,Central,Backpack,Accessories,3,1706.19,0.0,Credit Card,Diya,False,5118.57,5118.57,5118.57,2025,1,24,False,Medium,255.92849999999999
+ORD1114,2025-07-10,CUST120,Kolkata,East,Office Desk,Furniture,3,11675.74,0.0,Cash,Aarav,False,35027.22,35027.22,35027.22,2025,7,10,False,High,1751.361
+ORD1115,2025-09-11,CUST108,Pune,West,Notebook,Stationery,5,94.77,0.05,Credit Card,Aarav,False,473.85,473.85,473.84999999999997,2025,9,11,False,Low,23.692500000000003
+ORD1116,2025-07-21,CUST114,Delhi,North,Pen Pack,Stationery,5,114.14,0.05,Net Banking,Aarav,True,570.7,542.16,570.7,2025,7,21,False,Low,27.108
+ORD1117,2025-06-23,CUST121,Indore,Central,Office Desk,Furniture,5,11785.55,0.15,UPI,Meera,False,58927.75,50088.59,58927.75,2025,6,23,True,High,2504.4295
+ORD1118,2025-08-05,CUST149,Hyderabad,South,Mouse,Electronics,1,872.97,0.0,UPI,Aarav,False,872.97,872.97,872.97,2025,8,5,False,Low,43.648500000000006
+ORD1119,2025-02-16,CUST110,Bhubaneswar,East,Laptop,Electronics,2,70024.5,0.0,Debit Card,Kabir,False,140049.0,140049.0,140049.0,2025,2,16,True,High,7002.450000000001
+ORD1120,2025-06-09,CUST108,Pune,West,Pen Pack,Stationery,6,122.65,0.1,Net Banking,Meera,True,735.9,662.31,735.9000000000001,2025,6,9,False,Low,33.1155
+ORD1121,2025-01-11,CUST139,Chandigarh,North,Backpack,Accessories,6,1621.83,0.05,Cash,Kabir,False,9730.98,9244.43,9730.98,2025,1,11,False,Medium,462.22150000000005
+ORD1122,2025-05-21,CUST146,Ahmedabad,West,Mouse,Electronics,2,929.12,0.0,Net Banking,Anaya,False,1858.24,1858.24,1858.24,2025,5,21,False,Low,92.912
+ORD1123,2025-04-13,CUST121,Chennai,South,Keyboard,Electronics,4,1893.65,0.15,UPI,Ishaan,False,7574.6,6438.41,7574.6,2025,4,13,False,Medium,321.9205
+ORD1124,2025-06-10,CUST135,Ahmedabad,West,Notebook,Stationery,6,92.03,0.0,Net Banking,Ishaan,False,552.18,552.18,552.1800000000001,2025,6,10,False,Low,27.608999999999998
+ORD1125,2025-01-01,CUST150,Jaipur,North,Office Desk,Furniture,2,13173.1,0.0,Net Banking,Ishaan,True,26346.2,26346.2,26346.2,2025,1,1,False,High,1317.3100000000002
+ORD1126,2025-07-08,CUST120,Indore,Central,Backpack,Accessories,3,1563.91,0.1,UPI,Meera,False,4691.73,4222.56,4691.7300000000005,2025,7,8,False,Low,211.12800000000004
+ORD1127,2025-06-01,CUST139,Bhopal,Central,Office Desk,Furniture,4,11942.67,0.05,Credit Card,Aarav,False,47770.68,45382.15,47770.68,2025,6,1,True,High,2269.1075
+ORD1128,2025-01-15,CUST124,Ahmedabad,West,Monitor,Electronics,3,15832.28,0.0,Debit Card,Anaya,False,47496.84,47496.84,47496.840000000004,2025,1,15,True,High,2374.842
+ORD1129,2025-05-24,CUST123,Bengaluru,South,Monitor,Electronics,2,13824.85,0.05,UPI,Aarav,False,27649.7,26267.22,27649.7,2025,5,24,False,High,1313.361
+ORD1130,2025-01-27,CUST112,Kolkata,East,Laptop,Electronics,7,67434.47,0.05,UPI,Diya,False,472041.29,448439.23,472041.29000000004,2025,1,27,True,High,22421.9615
+ORD1131,2025-04-01,CUST118,Ahmedabad,West,Monitor,Electronics,7,15693.29,0.2,Debit Card,Aarav,True,109853.03,87882.42,109853.03,2025,4,1,True,High,4394.121
+ORD1132,2025-10-10,CUST138,Jaipur,North,Desk Chair,Furniture,3,7952.27,0.0,Debit Card,Meera,False,23856.81,23856.81,23856.81,2025,10,10,False,High,1192.8405
+ORD1133,2025-01-25,CUST127,Chandigarh,North,Office Desk,Furniture,2,11860.7,0.15,Cash,Diya,False,23721.4,20163.19,23721.4,2025,1,25,False,High,1008.1595
+ORD1134,2025-09-08,CUST131,Hyderabad,South,Water Bottle,Accessories,3,475.56,0.1,Debit Card,Aarav,False,1426.68,1284.01,1426.68,2025,9,8,False,Low,64.2005
+ORD1135,2025-08-07,CUST133,Indore,Central,Keyboard,Electronics,1,1741.71,0.15,UPI,Kabir,False,1741.71,1480.45,1741.71,2025,8,7,False,Low,74.02250000000001
+ORD1136,2025-09-21,CUST127,Jaipur,South,Mouse,Electronics,5,912.25,0.15,Cash,Diya,False,4561.25,3877.06,4561.25,2025,9,21,False,Low,193.853
+ORD1137,2025-03-30,CUST117,Chennai,South,Monitor,Electronics,2,15793.45,0.15,Credit Card,Kabir,False,31586.9,26848.86,31586.9,2025,3,30,False,High,1342.4430000000002
+ORD1138,2025-04-28,CUST110,Guwahati,East,Desk Chair,Furniture,4,7786.13,0.0,UPI,Kabir,False,31144.52,31144.52,31144.52,2025,4,28,False,High,1557.226
+ORD1139,2025-02-14,CUST144,Bhopal,Central,Water Bottle,Accessories,2,458.91,0.0,Credit Card,Aarav,False,917.82,917.82,917.82,2025,2,14,False,Low,45.891000000000005
+ORD1140,2025-01-01,CUST127,Indore,Central,Mouse,Electronics,3,875.04,0.05,Cash,Diya,False,2625.12,2493.86,2625.12,2025,1,1,False,Low,124.69300000000001
+ORD1141,2025-02-12,CUST142,Nagpur,Central,Water Bottle,Accessories,6,474.07,0.05,Cash,Kabir,False,2844.42,2702.2,2844.42,2025,2,12,False,Low,135.10999999999999
+ORD1142,2025-10-07,CUST132,Chandigarh,North,Office Desk,Furniture,3,13287.53,0.1,Net Banking,Diya,False,39862.59,35876.33,39862.590000000004,2025,10,7,False,High,1793.8165000000001
+ORD1143,2025-06-09,CUST115,Bhopal,Central,Keyboard,Electronics,4,1863.04,0.0,Net Banking,Aarav,True,7452.16,7452.16,7452.16,2025,6,9,False,Medium,372.608
+ORD1144,2025-08-28,CUST108,Guwahati,East,Monitor,Electronics,1,13737.57,0.1,Cash,Diya,False,13737.57,12363.81,13737.57,2025,8,28,False,Medium,618.1905
+ORD1145,2025-08-04,CUST131,Ahmedabad,West,Desk Chair,Furniture,4,8102.57,0.05,Debit Card,Kabir,False,32410.28,30789.77,32410.28,2025,8,4,False,High,1539.4885000000002
+ORD1146,2025-01-28,CUST115,Chandigarh,North,Office Desk,Furniture,5,13403.52,0.0,Cash,Ishaan,False,67017.6,67017.6,67017.6,2025,1,28,True,High,3350.8800000000006
+ORD1147,2025-05-16,CUST136,Indore,Central,Keyboard,Electronics,4,1869.84,0.0,Cash,Ishaan,True,7479.36,7479.36,7479.36,2025,5,16,False,Medium,373.968
+ORD1148,2025-09-26,CUST117,Bhubaneswar,East,Monitor,Electronics,4,15218.63,0.05,UPI,Meera,False,60874.52,57830.79,60874.52,2025,9,26,True,High,2891.5395000000003
+ORD1149,2025-07-28,CUST117,Hyderabad,South,Desk Chair,Furniture,3,7793.83,0.0,UPI,Meera,False,23381.49,23381.49,23381.489999999998,2025,7,28,False,High,1169.0745000000002
+ORD1150,2025-04-02,CUST147,Ahmedabad,West,Pen Pack,Stationery,1,117.45,0.0,Cash,Diya,False,117.45,117.45,117.45,2025,4,2,False,Low,5.8725000000000005
